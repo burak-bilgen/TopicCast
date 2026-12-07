@@ -4,11 +4,7 @@
 
 # Murmur
 
-**Pick any topic. Close your eyes. Listen.**
-
 A calm narrator for sleeping, unwinding and walking, written and voiced right on your iPhone.
-
-![iOS 26+](https://img.shields.io/badge/iOS-26%2B-black) ![SwiftUI](https://img.shields.io/badge/SwiftUI-orange) ![On-device AI](https://img.shields.io/badge/AI-on--device-7c6f9f)
 
 </div>
 
@@ -16,32 +12,32 @@ A calm narrator for sleeping, unwinding and walking, written and voiced right on
 
 The Fall of Rome, the deep ocean, a potter at the wheel: type what you are curious about, choose how long, and Murmur turns it into a session made for you.
 
-## Why Murmur
+## What it does well
 
-### 🔒 Private by design
+### Private by design
 Writing and speech both run on your device. No account, no API key, no tracking, no data collected. The network is used only to download the voice once and to read Wikipedia.
 
-### 📚 Grounded in real sources
-Murmur does not just ask a model to make things up. It retells real Wikipedia articles, then checks each section for refusals, repetition and names or numbers that are not in the source. Sections that fail are rewritten or skipped.
+### Grounded in real sources
+Murmur retells real Wikipedia articles, then checks each section for refusals, repetition and names or numbers that are not in the source. Sections that fail are rewritten or skipped.
 
-### 🌙 Built to let you drift off
+### Made for falling asleep
 In Sleep mode the voice slows, pauses grow longer, sentences get softer and the sound fades away at the end. Distressing subjects are filtered out of source selection.
 
-### ⚡ No waiting for the whole story
+### Starts quickly
 Sections are written just ahead of playback, so listening starts without generating the full session first.
 
-### 🎨 A cover for every topic
+### A cover for every topic
 Each topic gets its own generated artwork (hills, contour lines or tides). When the article has a freely licensed photo, it is shown with proper credit.
 
 ## Three ways to listen
 
 | Mode | For |
 |---|---|
-| 🌙 **Sleep** | Slow, soft narration that fades out |
-| 🍃 **Unwind** | A gentle break at the end of the day |
-| 🚶 **Walk** | Something interesting for the road |
+| **Sleep** | Slow, soft narration that fades out |
+| **Unwind** | A gentle break at the end of the day |
+| **Walk** | Something interesting for the road |
 
-## Also in the box
+## Also
 
 - Three voices
 - Playback speed from 0.85x to 1.3x
