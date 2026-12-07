@@ -1,0 +1,6 @@
+topic: the slow decline of the Western Roman Empire
+voice: af_heart
+voice load: 7.9 s
+text: 265 words in 11.2 s
+synthesis: 63.7 s of audio (incl. pauses) in 16.0 s
+real-time factor (synthesis time / audio time): 0.25 (must stay well below 1.0)
