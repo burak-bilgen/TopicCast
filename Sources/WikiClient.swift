@@ -27,7 +27,7 @@ struct WikiClient {
         config.timeoutIntervalForRequest = 12
         config.timeoutIntervalForResource = 25
         // Wikimedia asks automated clients to identify themselves; a generic app name is enough.
-        config.httpAdditionalHeaders = ["User-Agent": "SleepNarrator/1.0 (on-device sleep narration prototype)"]
+        config.httpAdditionalHeaders = ["User-Agent": "TopicCast/1.0 (on-device narration prototype)"]
         session = URLSession(configuration: config)
     }
 

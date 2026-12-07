@@ -50,7 +50,7 @@ final class SessionController: ObservableObject {
     @Published var speed: Float = 1
     @Published private(set) var chapterCount = 0
 
-    private let audio = SleepAudio()
+    private let audio = PlaybackEngine()
     private let tts = TTSEngine.shared
     private var engine = NarrationEngine()
     private(set) var mode: ListenMode = .sleep

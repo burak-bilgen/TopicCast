@@ -1,4 +1,4 @@
-# Murmur: design critique, roadmap, feature list
+# TopicCast: design critique, roadmap, feature list
 
 ## Why the old design looked generic
 - Purple/blue gradient background with twinkling stars, glass pills and glowing orbs: the default "AI app" look.

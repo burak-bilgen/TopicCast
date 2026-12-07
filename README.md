@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="Sources/Assets.xcassets/AppIcon.appiconset/icon-1024.png" width="128" alt="Murmur app icon">
+<img src="Sources/Assets.xcassets/AppIcon.appiconset/icon-1024.png" width="128" alt="TopicCast app icon">
 
-# Murmur
+# TopicCast
 
 A calm narrator for sleeping, unwinding and walking, written and voiced right on your iPhone.
 
@@ -10,7 +10,7 @@ A calm narrator for sleeping, unwinding and walking, written and voiced right on
 
 ---
 
-The Fall of Rome, the deep ocean, a potter at the wheel: type what you are curious about, choose how long, and Murmur turns it into a session made for you.
+The Fall of Rome, the deep ocean, a potter at the wheel: type what you are curious about, choose how long, and TopicCast turns it into a session made for you.
 
 ## What it does well
 
@@ -18,7 +18,7 @@ The Fall of Rome, the deep ocean, a potter at the wheel: type what you are curio
 Writing and speech both run on your device. No account, no API key, no tracking, no data collected. The network is used only to download the voice once and to read Wikipedia.
 
 ### Grounded in real sources
-Murmur retells real Wikipedia articles, then checks each section for refusals, repetition and names or numbers that are not in the source. Sections that fail are rewritten or skipped.
+TopicCast retells real Wikipedia articles, then checks each section for refusals, repetition and names or numbers that are not in the source. Sections that fail are rewritten or skipped.
 
 ### Made for falling asleep
 In Sleep mode the voice slows, pauses grow longer, sentences get softer and the sound fades away at the end. Distressing subjects are filtered out of source selection.
@@ -71,14 +71,14 @@ xcodegen generate
 ```
 
 ```bash
-open SleepNarrator.xcodeproj
+open TopicCast.xcodeproj
 ```
 
 Choose your team under Signing & Capabilities, then run.
 
 ## Status
 
-Murmur is a working prototype heading toward release and has not yet been tested on a physical device. See the [roadmap](docs/ROADMAP.md) and [release checklist](docs/RELEASE.md).
+TopicCast is a working prototype heading toward release and has not yet been tested on a physical device. See the [roadmap](docs/ROADMAP.md) and [release checklist](docs/RELEASE.md).
 
 ## Credits
 

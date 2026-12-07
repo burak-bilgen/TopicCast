@@ -1,7 +1,7 @@
 import SwiftUI
 
 @main
-struct SleepNarratorApp: App {
+struct TopicCastApp: App {
     @StateObject private var sample = SampleRunner()
 
     var body: some Scene {

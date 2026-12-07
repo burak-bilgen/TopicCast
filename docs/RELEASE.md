@@ -7,8 +7,8 @@ Done in the repo
 - Credits and license screen, Wikipedia (CC BY-SA 4.0) attribution while listening and after, Commons photo credit.
 
 You must do
-1. In Xcode set your Team under Signing (the project uses automatic signing, bundle id `com.burak.SleepNarrator`; change it if taken).
-2. Decide the final app name (currently "Murmur", set in `project.yml` and the Home title) and rerun `xcodegen generate`.
+1. In Xcode set your Team under Signing (the project uses automatic signing, bundle id `com.burak.TopicCast`; change it if taken).
+2. Confirm the app name ("TopicCast", set in `project.yml` and the Home title) and rerun `xcodegen generate`.
 3. Archive on a real iPhone 15 Pro or newer (Apple Intelligence needs it) and test: first-run voice download, a Walk and a Sleep session,
    lock screen and headphones, interruption by a call, airplane mode (replay from "Listen again" must still work).
 4. App Store Connect: privacy nutrition label "Data Not Collected"; age rating 4+ (generated text, no user content shared);

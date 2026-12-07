@@ -4,7 +4,7 @@ import MediaPlayer
 
 /// Plays queued speech buffers, slows the voice down over time, and fades out at the end.
 @MainActor
-final class SleepAudio {
+final class PlaybackEngine {
     private let engine = AVAudioEngine()
     private let player = AVAudioPlayerNode()
     private let timePitch = AVAudioUnitTimePitch()
@@ -261,7 +261,7 @@ final class SleepAudio {
     private func updateNowPlaying() {
         MPNowPlayingInfoCenter.default().nowPlayingInfo = [
             MPMediaItemPropertyTitle: nowPlayingTitle,
-            MPMediaItemPropertyArtist: "Sleep Narrator",
+            MPMediaItemPropertyArtist: "TopicCast",
             MPNowPlayingInfoPropertyElapsedPlaybackTime: elapsed,
             MPMediaItemPropertyPlaybackDuration: targetSeconds,
             MPNowPlayingInfoPropertyPlaybackRate: isPaused ? 0.0 : 1.0

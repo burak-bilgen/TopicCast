@@ -8,10 +8,10 @@
 
 /* Begin PBXBuildFile section */
 		0D078C40E6D9DB8BBB79D871 /* SessionStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = E6957581E3DEEDE47E8E02E6 /* SessionStore.swift */; };
+		1637EC9F86D4FE512E606337 /* TopicCastApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = E453C2CBADB9C000460DEBC9 /* TopicCastApp.swift */; };
 		17AFFD7935AF3FD93CE0EEEC /* WikiClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = C438E1C43F7C8456166C1978 /* WikiClient.swift */; };
-		1BC173446EC82F13A0663D9A /* SleepAudio.swift in Sources */ = {isa = PBXBuildFile; fileRef = ACBCAC0B77208E06E38176F6 /* SleepAudio.swift */; };
+		222AF511C81BAC122EA2D742 /* PlaybackEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6B3E39CE38768431422B08B0 /* PlaybackEngine.swift */; };
 		3E8C05A941BFC952C2B2D5B5 /* Presets.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7E02B5A5B5C13631CA0369B1 /* Presets.swift */; };
-		3F8942C2E608CBB629DE13EE /* SleepNarratorApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5B27A4A863704FDEF8425D7E /* SleepNarratorApp.swift */; };
 		4F5D0A8C8C3AF9C9736C17F1 /* NarrationEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2FC93121674ED172326BC80F /* NarrationEngine.swift */; };
 		53EF2A8CCCCDB6FCAAE1896A /* SessionController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7264160E1797C543E13CF576 /* SessionController.swift */; };
 		54D64761A901E40B1AB70B38 /* Narrator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3C6B6360BA8EBDB25D55672F /* Narrator.swift */; };
@@ -41,10 +41,10 @@
 		36D757B515723DAA004062C1 /* StoryWriter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StoryWriter.swift; sourceTree = "<group>"; };
 		3C6B6360BA8EBDB25D55672F /* Narrator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Narrator.swift; sourceTree = "<group>"; };
 		5311F9F57CE08C3F6BA87535 /* SleepNarrator.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = SleepNarrator.app; sourceTree = BUILT_PRODUCTS_DIR; };
-		5B27A4A863704FDEF8425D7E /* SleepNarratorApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SleepNarratorApp.swift; sourceTree = "<group>"; };
 		5C378667D3904869EB1F83E4 /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
 		60A897A044A4D34D77C4F803 /* TopicImage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TopicImage.swift; sourceTree = "<group>"; };
 		629EDF2C3D2D94FB38432C51 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		6B3E39CE38768431422B08B0 /* PlaybackEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlaybackEngine.swift; sourceTree = "<group>"; };
 		6DBD06B60A9B3D4401EEDF29 /* SourceMaterial.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SourceMaterial.swift; sourceTree = "<group>"; };
 		7244C6C7373B72F5C72BF6B2 /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Theme.swift; sourceTree = "<group>"; };
 		7264160E1797C543E13CF576 /* SessionController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SessionController.swift; sourceTree = "<group>"; };
@@ -53,9 +53,9 @@
 		7E05B9096E2702FAF1AC1ECA /* TextTools.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TextTools.swift; sourceTree = "<group>"; };
 		928FA20F643C4E862617F62B /* TTSEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TTSEngine.swift; sourceTree = "<group>"; };
 		944549379B7673CB0D33CFE7 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
-		ACBCAC0B77208E06E38176F6 /* SleepAudio.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SleepAudio.swift; sourceTree = "<group>"; };
 		C438E1C43F7C8456166C1978 /* WikiClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WikiClient.swift; sourceTree = "<group>"; };
 		D39C3ADDC8D1BF61E31C7B2B /* CoverArt.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CoverArt.swift; sourceTree = "<group>"; };
+		E453C2CBADB9C000460DEBC9 /* TopicCastApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TopicCastApp.swift; sourceTree = "<group>"; };
 		E6957581E3DEEDE47E8E02E6 /* SessionStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SessionStore.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
@@ -99,17 +99,17 @@
 				23C4437C209F0ABC3F93445A /* ListenMode.swift */,
 				2FC93121674ED172326BC80F /* NarrationEngine.swift */,
 				3C6B6360BA8EBDB25D55672F /* Narrator.swift */,
+				6B3E39CE38768431422B08B0 /* PlaybackEngine.swift */,
 				7C6AC2162634CE3D9084256F /* PlayerView.swift */,
 				7E02B5A5B5C13631CA0369B1 /* Presets.swift */,
 				629EDF2C3D2D94FB38432C51 /* PrivacyInfo.xcprivacy */,
 				7264160E1797C543E13CF576 /* SessionController.swift */,
 				E6957581E3DEEDE47E8E02E6 /* SessionStore.swift */,
-				ACBCAC0B77208E06E38176F6 /* SleepAudio.swift */,
-				5B27A4A863704FDEF8425D7E /* SleepNarratorApp.swift */,
 				6DBD06B60A9B3D4401EEDF29 /* SourceMaterial.swift */,
 				36D757B515723DAA004062C1 /* StoryWriter.swift */,
 				7E05B9096E2702FAF1AC1ECA /* TextTools.swift */,
 				7244C6C7373B72F5C72BF6B2 /* Theme.swift */,
+				E453C2CBADB9C000460DEBC9 /* TopicCastApp.swift */,
 				60A897A044A4D34D77C4F803 /* TopicImage.swift */,
 				928FA20F643C4E862617F62B /* TTSEngine.swift */,
 				C438E1C43F7C8456166C1978 /* WikiClient.swift */,
@@ -200,17 +200,17 @@
 				7A276046FDCFE5D7B1E247D5 /* ListenMode.swift in Sources */,
 				4F5D0A8C8C3AF9C9736C17F1 /* NarrationEngine.swift in Sources */,
 				54D64761A901E40B1AB70B38 /* Narrator.swift in Sources */,
+				222AF511C81BAC122EA2D742 /* PlaybackEngine.swift in Sources */,
 				BD463445888118B0985402C0 /* PlayerView.swift in Sources */,
 				3E8C05A941BFC952C2B2D5B5 /* Presets.swift in Sources */,
 				53EF2A8CCCCDB6FCAAE1896A /* SessionController.swift in Sources */,
 				0D078C40E6D9DB8BBB79D871 /* SessionStore.swift in Sources */,
-				1BC173446EC82F13A0663D9A /* SleepAudio.swift in Sources */,
-				3F8942C2E608CBB629DE13EE /* SleepNarratorApp.swift in Sources */,
 				F292E41F36DD331FA96CC226 /* SourceMaterial.swift in Sources */,
 				6C3EAAA99EAD374615485F28 /* StoryWriter.swift in Sources */,
 				80290414ACF359F19A610F85 /* TTSEngine.swift in Sources */,
 				72800D3B0C1950F7A2CECE57 /* TextTools.swift in Sources */,
 				9B3EA39DB1EE5689E5EBBA64 /* Theme.swift in Sources */,
+				1637EC9F86D4FE512E606337 /* TopicCastApp.swift in Sources */,
 				C62EA41B5E56416D9625F6A7 /* TopicImage.swift in Sources */,
 				17AFFD7935AF3FD93CE0EEEC /* WikiClient.swift in Sources */,
 			);
