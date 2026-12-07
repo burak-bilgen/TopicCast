@@ -1,34 +1,70 @@
-# Sleep Narrator (Murmur)
+<div align="center">
 
-An iOS app that tells you about any topic in a calm voice. Type a topic, pick a length, and the text is written and spoken on your device.
+<img src="Sources/Assets.xcassets/AppIcon.appiconset/icon-1024.png" width="128" alt="Murmur app icon">
 
-> Prototype. Not yet tested on a physical device.
+# Murmur
 
-## Features
+**Pick any topic. Close your eyes. Listen.**
 
-- **Three listening modes:** Sleep, Unwind and Walk, with a default picked by time of day
-- **On-device writing** with Apple Foundation Models, grounded in Wikipedia articles
-- **On-device voice** with Kokoro TTS (three voices)
-- **Winding down:** speech gradually slows and fades out at the end
-- **History:** replay finished sessions offline
-- **Generated cover art** for every topic
-- Playback speed control, audio-only screen, background audio
+A calm narrator for sleeping, unwinding and walking, written and voiced right on your iPhone.
 
-## How it works
+![iOS 26+](https://img.shields.io/badge/iOS-26%2B-black) ![SwiftUI](https://img.shields.io/badge/SwiftUI-orange) ![On-device AI](https://img.shields.io/badge/AI-on--device-7c6f9f)
 
-1. **Plan:** the on-device model picks a title, a length and the articles to use.
-2. **Gather:** article text is fetched from Wikipedia and split into chunks.
-3. **Narrate:** each chunk is retold calmly and passes a quality check.
-4. **Speak:** Kokoro synthesizes the audio, which is played as it is produced.
+</div>
 
-## Requirements
+---
 
-- iOS 26 or later
-- A device with Apple Intelligence turned on (iPhone 15 Pro or newer) to create new sessions
-- Internet on first launch to download the voice model (about 320 MB), and for Wikipedia
-- Xcode 26
+The Fall of Rome, the deep ocean, a potter at the wheel: type what you are curious about, choose how long, and Murmur turns it into a session made for you.
 
-## Getting started
+## Why Murmur
+
+### 🔒 Private by design
+Writing and speech both run on your device. No account, no API key, no tracking, no data collected. The network is used only to download the voice once and to read Wikipedia.
+
+### 📚 Grounded in real sources
+Murmur does not just ask a model to make things up. It retells real Wikipedia articles, then checks each section for refusals, repetition and names or numbers that are not in the source. Sections that fail are rewritten or skipped.
+
+### 🌙 Built to let you drift off
+In Sleep mode the voice slows, pauses grow longer, sentences get softer and the sound fades away at the end. Distressing subjects are filtered out of source selection.
+
+### ⚡ No waiting for the whole story
+Sections are written just ahead of playback, so listening starts without generating the full session first.
+
+### 🎨 A cover for every topic
+Each topic gets its own generated artwork (hills, contour lines or tides). When the article has a freely licensed photo, it is shown with proper credit.
+
+## Three ways to listen
+
+| Mode | For |
+|---|---|
+| 🌙 **Sleep** | Slow, soft narration that fades out |
+| 🍃 **Unwind** | A gentle break at the end of the day |
+| 🚶 **Walk** | Something interesting for the road |
+
+## Also in the box
+
+- Three voices
+- Playback speed from 0.85x to 1.3x
+- Replay past sessions offline
+- Background and lock screen audio
+- Text view or audio-only screen
+- Reduce Motion support
+
+## Hear it
+
+Listen to a [sample narration](samples/sample.wav) (about a minute, normal speed) and read the [timing report](samples/sample-report.txt): in that run, speech was synthesized about 4x faster than real time.
+
+## Under the hood
+
+```
+Topic → Plan → Wikipedia → Chunk → Retell → Quality gate → Voice → Playback
+```
+
+SwiftUI · Apple Foundation Models · Kokoro TTS on Core ML ([speech-swift](https://github.com/soniqo/speech-swift)) · AVAudioEngine
+
+## Run it
+
+You need Xcode 26 and, to create new sessions, a device with Apple Intelligence (iPhone 15 Pro or newer). The first launch downloads a voice model of about 320 MB.
 
 ```bash
 brew install xcodegen
@@ -42,16 +78,11 @@ xcodegen generate
 open SleepNarrator.xcodeproj
 ```
 
-In Xcode, choose your team under Signing & Capabilities, then run.
+Choose your team under Signing & Capabilities, then run.
 
-## Project layout
+## Status
 
-| Path | Contents |
-|---|---|
-| `Sources/` | Swift source, assets, privacy manifest |
-| `docs/` | [Roadmap](docs/ROADMAP.md) and [release checklist](docs/RELEASE.md) |
-| `samples/` | Sample narration text, audio and timing report |
-| `project.yml` | XcodeGen project definition |
+Murmur is a working prototype heading toward release and has not yet been tested on a physical device. See the [roadmap](docs/ROADMAP.md) and [release checklist](docs/RELEASE.md).
 
 ## Credits
 
